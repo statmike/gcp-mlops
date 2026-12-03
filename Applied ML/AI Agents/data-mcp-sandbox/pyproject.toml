@@ -83,3 +83,8 @@ addopts = "-ra"
 # because both directories carry a `_bootstrap` module and adding each would make
 # which one wins depend on path order.
 pythonpath = ["src", "scripts"]
+
+[[tool.uv.index]]
+name = "pypi"
+url = "https://pypi.org/simple"
+default = true
